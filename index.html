@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romain · Copywriter-stratégiste</title>
+<meta name="description" content="Romain, copywriter-stratégiste. J'écris des pages, des emails, des newsletters et des publicités qui donnent envie de passer à l'action.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3F5F4; --paper-2:#E6EBE9; --card:#FFFFFF; --ink:#16201B; --ink-2:#4A5550; --line:#D2DAD6; --bp:#13262F; --bp-2:#1C3542; --bp-line:#3E6E8E; --green:#2F4A3A; --green-2:#3D5E4A; --lake:#3E6E8E; --lake-dark:#1F3F55; --lake-soft:#E2EBEF; --lake-tint:#CFE0EA; --amber:#B7791F; --amber-soft:#F6EBD4;
+    --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"IBM Plex Sans",system-ui,sans-serif; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px;gap:16px}
+  nav .links{display:flex;gap:24px}
+  nav a{text-decoration:none}
+  nav .links a:hover{color:var(--green)}
+  .btn{display:inline-block;font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:14px 22px;border:1.5px solid var(--ink);transition:.15s}
+  .btn.primary{background:var(--green);border-color:var(--green);color:var(--paper)}
+  .btn.primary:hover{background:var(--green-2);border-color:var(--green-2)}
+  .btn:not(.primary):hover{background:var(--ink);color:var(--paper)}
+  .btn.small{padding:9px 14px;font-size:12px}
+
+  section{padding:88px 0;border-bottom:1px solid var(--line)}
+  .label{color:var(--green);margin-bottom:18px;display:block}
+  h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.15}
+  h2{font-size:clamp(28px,3.6vw,40px);max-width:26ch;margin-bottom:24px}
+  p+p{margin-top:1em}
+  .lead{font-size:20px;color:var(--ink-2);max-width:58ch}
+
+  /* page de garde */
+  .docbar{display:flex;flex-wrap:wrap;border:1.5px solid var(--ink);margin-bottom:44px}
+  .docbar div{padding:10px 14px;border-right:1px solid var(--ink);flex:1 1 160px}
+  .docbar div:last-child{border-right:none}
+  .docbar small{display:block;font:500 10px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
+  .docbar span{font:500 13px/1.3 var(--mono)}
+  .hero{padding:48px 0 88px}
+  .hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:56px;align-items:start}
+  .hero h1{font-size:clamp(34px,4.6vw,54px);margin:14px 0 22px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+  .portrait img{aspect-ratio:1086/1240;object-fit:cover;border:1.5px solid var(--ink)}
+  .portrait figcaption{margin-top:8px;color:var(--ink-2);font-size:11px}
+  .toc{margin-top:44px;border-top:1.5px solid var(--ink)}
+  .toc a{display:flex;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:16px}
+  .toc a:hover{color:var(--green)}
+  .toc b{font:500 12px var(--mono);color:var(--green);min-width:34px}
+  .toc i{flex:1;border-bottom:1px dotted var(--line);margin:0 4px;transform:translateY(-4px)}
+
+  /* schéma */
+  .schema{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin-top:36px}
+  .part{flex:1 1 150px;border:1.5px solid var(--ink);background:var(--card);padding:16px 16px 18px;position:relative}
+  .part small{display:block;font:500 11px var(--mono);color:var(--green);letter-spacing:.08em;margin-bottom:6px}
+  .part b{display:block;font-size:17px}
+  .part span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
+  .part.end{background:var(--green);color:var(--paper);border-color:var(--green)}
+  .part.end small,.part.end span{color:#C9D8CD}
+  .arrow{align-self:center;padding:0 8px;font:500 20px var(--mono);color:var(--ink-2)}
+
+  /* encadrés de notice */
+  .box{margin-top:32px;max-width:70ch;border:1.5px solid var(--green);background:var(--card);padding:16px 20px 16px 20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+  .box b{font:500 11px/1 var(--mono);letter-spacing:.1em;padding:6px 8px;background:var(--green);color:var(--paper)}
+  .box.warn{border-color:var(--amber);background:var(--amber-soft)}
+  .box.warn b{background:var(--amber)}
+
+  /* tableau de dépannage */
+  #diagnostic{background:var(--paper-2)}
+  table{width:100%;border-collapse:collapse;margin-top:32px;background:var(--card);border:1.5px solid var(--ink);font-size:16px}
+  th{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:12px 14px;background:var(--ink);color:var(--paper)}
+  td{padding:16px 14px;border-top:1px solid var(--line);vertical-align:top}
+  td:first-child{font-weight:600}
+  td a{font:500 12px var(--mono);color:var(--green);white-space:nowrap}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chips span{border:1px solid var(--ink);padding:7px 11px;font-size:14px;background:var(--card)}
+
+
+  .cesar{margin:0 0 24px;padding-left:18px;border-left:3px solid var(--green)}
+  .cesar blockquote{margin:0;padding:0;background:none;border:none;font-size:22px;font-style:italic;color:var(--ink)}
+  .cesar figcaption{margin-top:8px;color:var(--ink-2);font-size:11px}
+  .cesar i{font-style:italic;text-transform:none;letter-spacing:0}
+  /* la machine */
+  #machine{background:var(--bp);color:#E6EEF2;border-bottom:none}
+  #machine .label{color:#8FB4C9}
+  #machine .lead{color:#B8CAD4}
+  .bench{margin-top:36px;border:1px solid #2E4B5A;background:var(--bp-2);background-image:linear-gradient(#24414f 1px,transparent 1px),linear-gradient(90deg,#24414f 1px,transparent 1px);background-size:28px 28px;padding:20px}
+  .vue{width:100%;height:auto;display:block}
+  .vue .shaft{stroke:#5E89A3;stroke-width:6;stroke-linecap:round}
+  .pc{cursor:pointer}
+  .pc>*{fill:#203C4A;stroke:#8FB4C9;stroke-width:2;transition:.15s}
+  .pc .in{fill:var(--bp)}
+  .pc .belt,.pc .fin,.pc .pipe,.pc .needle,.pc .dial{fill:none}
+  .pc .needle{stroke:#E2B65C;stroke-width:3}
+  .pc .tl{fill:#E2B65C;stroke:none;font:500 13px var(--mono);letter-spacing:.2em;text-anchor:middle}
+  .pc:hover>*:not(.tl),.pc.on>*:not(.tl){stroke:#E2B65C}
+  .pc.on>*:not(.in):not(.belt):not(.fin):not(.pipe):not(.needle):not(.dial):not(.tl){fill:#2F4F5E}
+  .balloons line{stroke:#8FB4C9;stroke-width:1.2;stroke-dasharray:3 3}
+  .balloons circle{fill:var(--bp);stroke:#8FB4C9;stroke-width:1.5}
+  .balloons text{fill:#E6EEF2;font:500 13px var(--mono);text-anchor:middle}
+  .parts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+  .parts button{font:inherit;letter-spacing:.06em;text-transform:uppercase;font-size:11px;background:transparent;color:#B8CAD4;border:1px solid #3E6077;padding:8px 11px;cursor:pointer}
+  .parts button.on{background:#E2B65C;border-color:#E2B65C;color:var(--bp)}
+  .parts button.done::after{content:" ✓"}
+  .sheet{background:#F3F5F4;color:var(--ink);padding:24px 26px;display:grid;grid-template-columns:1fr 1fr;gap:22px 36px}
+  .sheet h3{grid-column:1/-1;font-size:26px}
+  .sheet h3 small{display:block;font:500 11px var(--mono);letter-spacing:.1em;color:var(--lake);margin-bottom:6px;text-transform:uppercase}
+  .sheet dt{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
+  .sheet dd{font-size:16px}
+  .sheet .strat{border-left:3px solid #E2B65C;padding-left:12px}
+  .sheet .strat dt{color:#8A5A12}
+  .sheet .wide{grid-column:1/-1}
+  .sheet .see{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+  .sheet .next{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .sheet .next p{font-size:19px;font-style:italic;font-weight:500;max-width:46ch}
+  .sheet .next button{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:12px 18px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+  .sheet .next button:hover{background:var(--green);border-color:var(--green)}
+  .sheet dd a{color:var(--green);font-weight:500}
+  .sheet .q{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .sheet .q span{font-weight:600;margin-right:6px}
+  .sheet .q button{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:9px 13px;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+  .sheet .q button:hover{background:var(--ink);color:#fff}
+  .result{margin-top:14px;color:#E6EEF2}
+  .result:empty{display:none}
+  .result .r{border:1px solid #E2B65C;padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .result b{color:#E2B65C}
+  #machine .box{border-color:#3E6077;background:transparent;color:#E6EEF2}
+  #machine .box b{background:#E2B65C;color:var(--bp)}
+  @media (max-width:820px){.sheet{grid-template-columns:1fr;padding:20px}.bench{padding:10px}}
+
+  /* fiches */
+  #projets{background:var(--lake-soft)}
+  #projets .label{color:var(--lake)}
+  .case{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;padding:60px 0;border-top:1px solid #C3D3DC}
+  .case:first-of-type{border-top:none;padding-top:20px}
+  .case .shot{border:1.5px solid var(--lake-dark);background:var(--card);padding:8px;align-self:start}
+  .case .shot img{aspect-ratio:16/9;object-fit:cover;object-position:top}
+  .fiche{color:var(--lake);margin-bottom:6px}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .tag{border:1px solid var(--lake);padding:4px 9px;color:var(--lake-dark)}
+  .tag.client{background:var(--lake-tint);border-color:var(--lake-tint)}
+  .case h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:8px}
+  .case .who{color:var(--ink-2);margin-bottom:18px}
+  .case p{color:#2B2E28}
+  .after{margin-top:20px;padding:14px 16px;background:#D3E1E8;font-size:16px}
+  .after b{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:4px;color:var(--ink-2);font-weight:500}
+  blockquote{margin-top:20px;padding:18px 20px;background:var(--card);border-left:3px solid var(--lake);font-size:17px}
+  blockquote cite{display:block;margin-top:8px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--ink-2)}
+  .case .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+
+  .ia{background:var(--green);color:var(--paper);border-bottom:none}
+  .ia .label{color:#B9CBBE}
+  .ia p{color:#E3EAE2;max-width:62ch}
+
+  /* technicien */
+  .record{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--ink);margin:8px 0 40px;background:var(--card)}
+  .record div{padding:16px 18px;border-right:1px solid var(--line)}
+  .record div:last-child{border-right:none}
+  .record small{display:block;font:500 11px var(--mono);letter-spacing:.08em;color:var(--green);margin-bottom:6px;text-transform:uppercase}
+  .record b{display:block;font-size:17px}
+  .record span{display:block;font-size:15px;color:var(--ink-2)}
+  .text{max-width:64ch}
+  .video{display:inline-flex;flex-direction:column;gap:10px;margin:8px 0 24px;text-decoration:none;color:var(--ink);font-size:12px;letter-spacing:.04em}
+  .video .thumb{position:relative;display:block;width:320px;max-width:100%;border:1.5px solid var(--ink);overflow:hidden}
+  .video img{width:100%;height:auto}
+  .video b{position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;background:var(--green);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:18px;padding-left:4px}
+  .video:hover b{background:var(--lake)}
+
+  .contact{border-bottom:none;padding-bottom:72px;background:var(--lake);color:#F2F6F8}
+  .contact .label{color:var(--lake-tint)}
+  .contact h2{font-size:clamp(40px,6vw,68px)}
+  .mail{font-size:clamp(20px,3vw,30px);font-weight:500;text-decoration:none;border-bottom:2px solid #F2F6F8}
+  .agences{margin-top:40px;padding:20px 22px;border:1px dashed #A9C3D3;max-width:640px}
+  footer{padding:24px 0;color:var(--ink-2)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:820px){
+    body{font-size:17px}
+    section{padding:64px 0}
+    nav .links{display:none}
+    .hero-grid,.case{grid-template-columns:1fr;gap:32px}
+    .portrait{max-width:300px}
+    .wrap{padding:0 16px}
+    .arrow{width:100%;text-align:center;padding:4px 0;transform:rotate(90deg)}
+    .record{grid-template-columns:1fr}
+    .record div{border-right:none;border-bottom:1px solid var(--line)}
+    table,thead,tbody,tr,td{display:block}
+    thead{display:none}
+    tr{border-top:1px solid var(--line);padding:6px 0}
+    td{border:none;padding:6px 14px}
+    td::before{content:attr(data-l);display:block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="mono"><b>Romain</b> · Copywriter-stratégiste</a>
+    <div class="links mono">
+      <a href="#machine">La machine</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Qui je suis</a>
+    </div>
+    <a href="#contact" class="btn small primary">Parlons de ton projet</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="mono label">Copywriter-stratégiste</span>
+        <h1>Ton prospect a envie d'acheter. Pourquoi ne passe-t-il pas à l'action ?</h1>
+        <figure class="cesar">
+          <blockquote>« Les hommes croient volontiers ce qu'ils désirent. »</blockquote>
+          <figcaption class="mono">Jules César · <i>La Guerre des Gaules</i></figcaption>
+        </figure>
+        <p class="lead">Le désir est déjà là. La stratégie est de savoir où il se perd et d'écrire ce qui le garde jusqu'à l'achat.</p>
+        <div class="ctas">
+          <a href="#contact" class="btn primary">Parlons de ton projet</a>
+          <a href="#machine" class="btn">Voir la machine ↓</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="images/romain.jpg" alt="Portrait de Romain" width="1086" height="1240">
+        <figcaption class="mono">Romain · Ex-chef d'équipe de maintenance hélicoptères · Ex-manager d'équipe dans le spatial</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<section id="machine">
+  <div class="wrap">
+    <span class="mono label">01 · La machine</span>
+    <h2>Ton tunnel de vente est une machine. Chaque texte en est une pièce.</h2>
+    <p class="lead">Suis les pièces dans l'ordre, ou clique directement sur celle qui t'intéresse.</p>
+    <div class="bench">
+      <svg viewBox="0 0 900 300" class="vue" role="img" aria-label="Vue éclatée d'un moteur : six pièces numérotées">
+        <line x1="30" y1="185" x2="760" y2="185" class="shaft"/>
+        <g class="pc" data-p="0"><rect x="40" y="150" width="96" height="70" rx="10"/><rect x="136" y="168" width="26" height="34" rx="4"/><circle cx="88" cy="185" r="16" class="in"/></g>
+        <g class="pc" data-p="1"><path d="M200 135 L290 160 L290 210 L200 235 Z"/><rect x="290" y="170" width="18" height="30"/></g>
+        <g class="pc" data-p="2"><circle cx="380" cy="185" r="38"/><circle cx="470" cy="185" r="24"/><path d="M380 147 L470 161 M380 223 L470 209" class="belt"/><circle cx="380" cy="185" r="10" class="in"/><circle cx="470" cy="185" r="7" class="in"/></g>
+        <g class="pc" data-p="3"><rect x="530" y="120" width="170" height="130" rx="6"/><path d="M548 120 V100 M572 120 V100 M596 120 V100 M620 120 V100 M644 120 V100 M668 120 V100 M688 120 V100" class="fin"/><rect x="560" y="150" width="110" height="70" rx="4" class="in"/></g>
+        <g class="pc" data-p="4"><rect x="300" y="22" width="260" height="46" rx="23"/><path d="M430 68 V112 L560 112 L560 120" class="pipe"/><text x="430" y="50" class="tl">ÉMOTION</text></g>
+        <g class="pc" data-p="5"><circle cx="820" cy="185" r="50"/><path d="M820 185 L848 160" class="needle"/><circle cx="820" cy="185" r="5" class="in"/><path d="M782 205 A44 44 0 1 1 858 205" class="dial"/></g>
+        <g class="balloons">
+          <line x1="88" y1="150" x2="88" y2="105"/><circle cx="88" cy="92" r="14"/><text x="88" y="97">1</text>
+          <line x1="245" y1="140" x2="245" y2="105"/><circle cx="245" cy="92" r="14"/><text x="245" y="97">2</text>
+          <line x1="425" y1="225" x2="425" y2="265"/><circle cx="425" cy="278" r="14"/><text x="425" y="283">3</text>
+          <line x1="615" y1="250" x2="615" y2="265"/><circle cx="615" cy="278" r="14"/><text x="615" y="283">4</text>
+          <line x1="300" y1="45" x2="262" y2="45"/><circle cx="248" cy="45" r="14"/><text x="248" y="50">5</text>
+          <line x1="820" y1="135" x2="820" y2="105"/><circle cx="820" cy="92" r="14"/><text x="820" y="97">6</text>
+        </g>
+      </svg>
+      <div class="parts mono" role="tablist"></div>
+      <div class="sheet" aria-live="polite"></div>
+    </div>
+    <div class="box"><b>NOTE</b><p>Je ne change pas tout le moteur d'un coup. Je commence par la pièce qui peut t'apporter des retours rapidement.</p></div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <span class="mono label">02 · Projets</span>
+    <h2>Mes projets.</h2>
+
+    <article class="case" id="lola">
+      <a class="shot" href="https://nepita-floral-showcase.lovable.app/" target="_blank" rel="noopener"><img src="images/lola.jpg" alt="Landing page mariage de Nepita Flower Truck" loading="lazy"></a>
+      <div>
+        <div class="tags mono"><span class="tag client">Cliente</span><span class="tag">Landing page</span></div>
+        <p class="fiche mono">Projet 01</p>
+        <h3>Lola, fleuriste de mariage</h3>
+        <p class="who mono">Nepita Flower Truck · Haute-Corse</p>
+        <p>Lola est fleuriste en Haute-Corse. Mais pas comme n'importe quelle fleuriste, car… son atelier est un camion ! Elle a un compte Instagram, mais aucun moyen de centraliser ses demandes de devis, pour les mariages par exemple.</p>
+        <p>Après l'audit de son marketing, il y avait plusieurs pistes : une liste WhatsApp pour indiquer à ses clients réguliers dans quel village elle se trouve, d'autres événements que les mariages à proposer, les livraisons, des cartes cadeaux pour l'hiver. J'ai choisi ce qui était possible de réaliser tout de suite et pouvait lui apporter des retours rapidement : une page mariage qui donne envie de demander un devis.</p>
+        <p>Je voulais qu'on retrouve sur la page la même chaleur et la même gentillesse que chez Lola.</p>
+        <blockquote>« J'ai beaucoup aimé la démarche de Romain. Cette page me ressemble complètement et en Corse, ça change de d'habitude ! J'ai déjà les premiers devis qui arrivent ! »<cite>Lola · Nepita Flower Truck</cite></blockquote>
+        <div class="links"><a class="btn small" href="https://nepita-floral-showcase.lovable.app/" target="_blank" rel="noopener">Voir la page ↗</a></div>
+      </div>
+    </article>
+
+    <article class="case" id="lucas">
+      <a class="shot" href="https://royaume-owlsphere.netlify.app/" target="_blank" rel="noopener"><img src="images/lucas.jpg" alt="Le jeu d'audit de tunnel créé pour Lucas" loading="lazy"></a>
+      <div>
+        <div class="tags mono"><span class="tag">Proposition spontanée</span><span class="tag">Audit en vidéo Loom</span><span class="tag">Audit en jeu</span></div>
+        <p class="fiche mono">Projet 02</p>
+        <h3>Lucas, coach sportif et de nutrition</h3>
+        <p class="who mono">Grosse audience Instagram · coaching à 420–720 €</p>
+        <p>Sur les réseaux et dans ses vidéos, Lucas est très « vivant », une boule de nerfs pour ses abonnés, mais toujours dans la bienveillance et dans l'accompagnement pour aider, et les gens lui font confiance. Mais après un Linktree à 6 liens sur son compte, on arrivait sur une page froide, où toute l'émotion était perdue et où on nous demandait simplement de payer.</p>
+        <p>Je lui ai d'abord envoyé un Loom pour lui montrer où il perdait des prospects et les axes d'amélioration possibles. Sans réponse, je l'ai relancé avec un jeu, parce que je sais qu'il aime jouer. Il montrait qu'une VSL et plus d'émotion sur sa page lui permettraient de garder l'émotion du prospect jusqu'à l'achat. Je ne lui ai pas proposé de tout faire d'un coup.</p>
+        <div class="after"><b>Ensuite</b>Pas de réponse. Plus tard, il a modifié tout son site, sur les points que j'avais relevés. Le diagnostic était le bon.</div>
+        <div class="links">
+          <a class="btn small" href="https://royaume-owlsphere.netlify.app/" target="_blank" rel="noopener">Jouer au jeu ↗</a>
+          <a class="btn small" href="https://www.loom.com/share/c1c48768152644aa9b3dc25e265c2204" target="_blank" rel="noopener">Voir le Loom ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="case" id="valentin">
+      <a class="shot" href="https://cross-feat-rehab-flow.lovable.app/" target="_blank" rel="noopener"><img src="images/valentin.jpg" alt="L'audit de tunnel interactif réalisé pour Valentin" loading="lazy"></a>
+      <div>
+        <div class="tags mono"><span class="tag">Proposition spontanée</span><span class="tag">Audit de tunnel interactif</span></div>
+        <p class="fiche mono">Projet 03</p>
+        <h3>Valentin, kiné du sport</h3>
+        <p class="who mono">6 971 abonnés Instagram</p>
+        <p>Valentin faisait tout lui-même sur Instagram : il répondait à la main à chaque message. Avec un formulaire en bio et une chaîne YouTube à 17 abonnés, tout reposait sur son compte. S'il y avait un problème avec son compte, il risquait de perdre toute son audience et ses futurs accompagnements.</p>
+        <p>Il y avait aussi des choses à faire sur ses hooks, mais j'ai préféré commencer par une landing page avec récupération des emails. J'ai présenté l'audit comme une séance de CrossFit, puis un bilan kiné : cette fois, c'est moi qui prenais le bilan.</p>
+        <div class="after"><b>Ensuite</b>Il m'a répondu que le travail était super, mais qu'il n'avait pas besoin d'un copywriter pour l'instant.</div>
+        <div class="links"><a class="btn small" href="https://cross-feat-rehab-flow.lovable.app/" target="_blank" rel="noopener">Voir l'audit ↗</a></div>
+      </div>
+    </article>
+
+    <article class="case" id="enora">
+      <a class="shot" href="https://enora-newsletter.lovable.app/" target="_blank" rel="noopener"><img src="images/enora.jpg" alt="La newsletter écrite pour Enora" loading="lazy"></a>
+      <div>
+        <div class="tags mono"><span class="tag">Proposition spontanée</span><span class="tag">Newsletter</span></div>
+        <p class="fiche mono">Projet 04</p>
+        <h3>Enora, kiné spécialisée CrossFit</h3>
+        <p class="who mono">Une liste email, aucune newsletter</p>
+        <p>Le site et la landing page d'Enora étaient très bien. Mais en s'inscrivant à sa liste email, on ne recevait aucune newsletter. Et elle avait un bon témoignage client qu'elle n'exploitait pas, celui de Joel :</p>
+        <blockquote>« J'étais sceptique pendant les premières semaines, ne voyant pas de progrès, mais me voilà 2 mois après ne ressentant plus aucune douleur sur tous les mouvements du CrossFit. »<cite>Joel · CrossFit</cite></blockquote>
+        <p style="margin-top:20px">J'ai écrit une newsletter autour de ce témoignage, pour lever l'objection « je ne vois pas de progrès ». Il y avait aussi quelque chose à faire avec ses masterclass, mais j'ai commencé par la newsletter.</p>
+        <div class="links"><a class="btn small" href="https://enora-newsletter.lovable.app/" target="_blank" rel="noopener">Lire la newsletter ↗</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="ia" id="ia">
+  <div class="wrap">
+    <span class="mono label">03 · Pourquoi pas une IA ?</span>
+    <h2>« Pourquoi te payer, alors que l'IA peut écrire ? »</h2>
+    <p>Une IA peut écrire un texte. Mais pour Enora, il fallait d'abord s'inscrire à sa liste email et remarquer qu'on ne recevait aucune newsletter. Pour Lucas, il fallait regarder ses vidéos, puis sa page de vente, et voir que l'émotion se perdait entre les deux.</p>
+    <p>C'est ce travail-là que je fais avant d'écrire.</p>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap">
+    <span class="mono label">04 · Qui je suis</span>
+    <h2>Sans les hommes, on ne peut pas avancer.</h2>
+    <div class="record">
+      <div><small>Armée</small><b>Chef d'équipe de maintenance</b><span>Hélicoptères</span></div>
+      <div><small>Spatial</small><b>Assemblage, puis management</b><span>Moteurs de satellites</span></div>
+      <div><small>Copywriting</small><b>Copywriter-stratégiste</b><span>Formé à L'Académie de Théo Rossi</span></div>
+    </div>
+    <div class="text">
+      <p>Il y a quelques années, j'étais militaire. Quelques mois après mon affectation, on reçoit un appel en urgence : un hélicoptère en exercice s'était posé en montagne et venait de percer sa roue. Il ne pouvait plus se reposer sans risquer de se crasher.</p>
+      <p>Je me rappelle encore la réparation de cette roue, une fois de retour à la base, avec l'hélicoptère qui volait au-dessus de moi. Ce jour-là, la coordination entre les pilotes et ceux au sol a été parfaite. Chaque personne est importante.</p>
+      <p>Ensuite, j'ai rejoint le spatial, une passion depuis que je suis enfant. J'y ai assemblé des moteurs de satellites, puis managé une équipe. La réussite dont je suis le plus fier, ce n'est pas seulement celle d'une équipe : c'est celle de toute une société, tournée vers un but commun.</p>
+      <a class="video" href="https://www.linkedin.com/posts/exotrail_spacevan-spacevan-activity-7265289386311696384-04y-" target="_blank" rel="noopener">
+        <span class="thumb"><img src="images/spacevan.jpg" alt="Miniature de la vidéo spacevan sur LinkedIn" width="1280" height="720" loading="lazy"><b aria-hidden="true">▶</b></span>
+        <span class="mono">Un an de spacevan™ · Voir la vidéo sur LinkedIn ↗</span>
+      </a>
+      <p>Puis j'ai découvert le copywriting. Quand j'ai vu mes mots aider un proche à reprendre une activité sportive et une bonne nutrition, j'ai compris que l'émotion que je mets dans mes textes pouvait aider les gens.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="mono label">05 · Contact</span>
+    <h2>Parlons de ton projet.</h2>
+    <p class="lead" style="color:#E3ECF1;margin:0 0 28px">Tu sais maintenant d'où je viens et comment je travaille. Si tu veux en savoir plus sur moi, ou me parler de ton projet, je serai content d'échanger avec toi.</p>
+    <a class="mail" href="mailto:romain.capitani@gmail.com">romain.capitani@gmail.com</a>
+    <div class="agences">
+      <span class="mono label" style="margin-bottom:8px">Agences et recruteurs</span>
+      <p>Je suis aussi disponible pour des missions en agence.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap mono"><span>Romain · Copywriter-stratégiste</span><span>© 2026</span></div>
+</footer>
+
+<script>
+(function(){
+  var P=[
+   {n:"Le démarreur",c:"La publicité / Ads",
+    f:"Tout se joue en trois secondes. Ton prospect fait défiler son écran, et ta pub doit lui faire dire : « c'est exactement ce que je vis » et l'arrêter.",
+    l:"Avant d'écrire, je cherche ce qu'il se dit déjà dans sa tête. Une pub, une idée, une personne, une douleur. Et ce que la pub promet, la page devra le tenir."},
+   {n:"L'admission",c:"La landing page",
+    f:"Elle a un seul travail : faire faire une action précise. Laisser son email, demander un devis, prendre rendez-vous. Beaucoup de gens sont intéressés mais n'agissent pas tout de suite : si tu ne récupères pas leur contact, tu ne les revois jamais.",
+    l:"D'où vient ton prospect, et s'il te connaît déjà. C'est ce qui décide de la longueur de la page. Ensuite, je vérifie qu'il retrouve exactement ce qu'on lui a promis, avec les mêmes mots. Une seule action à faire, pas deux.",
+    t:"Toute l'audience de Valentin reposait sur son compte Instagram. Il y avait aussi ses hooks à travailler, mais j'ai commencé par une landing page qui récupère les emails. Lola, elle, n'avait aucun moyen de centraliser ses demandes de devis : j'ai écrit une page mariage qui donne envie d'en demander un.",
+    e:[["#valentin","Projet Valentin"],["#lola","Projet Lola"]]},
+   {n:"La transmission",c:"Les emails",
+    f:"Un email seul ne fait rien. Une séquence, elle, inverse totalement le mouvement : chaque message prépare le suivant. C'est là que la confiance se construit, ou disparaît simplement.",
+    l:"L'ordre compte plus que la quantité. Dans chaque email : une idée, une émotion, une action. Et surtout, rester présent.",
+    t:"Chez Enora, on s'inscrivait à sa liste email et on ne recevait rien. Elle avait pourtant un très bon témoignage client. J'ai écrit une newsletter autour de ce témoignage, pour lever l'objection « je ne vois pas de progrès ».",
+    e:[["#enora","Projet Enora"]]},
+   {n:"Le moteur",c:"La page de vente et la VSL",
+    f:"Une bonne page de vente ne pousse pas. Elle enlève ce qui retient : les doutes, les solutions déjà essayées qui n'ont pas marché. En vidéo, c'est une histoire, et tout se joue dans les 30 premières secondes.",
+    l:"Je ne parle pas de l'offre trop tôt. D'abord la situation de ton prospect, ce qu'il a déjà essayé, la vraie cause de son problème. L'offre arrive comme une suite logique.",
+    t:"Les gens font confiance à Lucas dans ses vidéos. Mais ils arrivaient sur une page froide, qui leur demandait simplement de payer. Je ne lui ai pas proposé de tout refaire : une VSL et plus d'émotion sur sa page.",
+    e:[["#lucas","Projet Lucas"]],
+    x:"Toutes les pièces sont là. Pourtant, le moteur peut encore caler."},
+   {n:"Le carburant",c:"L'émotion",
+    f:"C'est elle qui fait tourner toutes les autres pièces. On achète avec l'émotion, puis on justifie avec la logique.",
+    l:"Si l'émotion se perd en route, entre ta vidéo et ta page, entre tes emails et ton offre, la machine tourne à vide. Je vérifie qu'elle circule du premier contact jusqu'à l'achat.",
+    t:"Chez Lucas, toute l'émotion de ses vidéos se perdait sur sa page. Pour Lola, je voulais qu'on retrouve sur la page la même chaleur et la même gentillesse que chez elle.",
+    e:[["#lucas","Projet Lucas"],["#lola","Projet Lola"]],
+    x:"Alors, où se perd-elle chez toi ?"},
+   {n:"Le contrôle technique",c:"L'audit de tunnel de vente",
+    f:"Avant de toucher à une seule pièce, je fais le contrôle.",
+    l:"Où en est ton prospect, ce que ton marché a déjà entendu, les mots qu'il utilise vraiment. Ensuite seulement, je décide par quoi commencer.",
+    t:"J'adapte l'audit au client. Pour Valentin, kiné CrossFit, je l'ai présenté comme une séance de CrossFit, puis un bilan kiné. Pour Lucas, un Loom, puis un jeu.",
+    e:[["#valentin","Audit de Valentin"],["#lucas","Loom et jeu de Lucas"]]}
+  ];
+  var sv=document.querySelectorAll('.pc'), bar=document.querySelector('.parts'), sh=document.querySelector('.sheet');
+  P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.textContent=(i+1)+' · '+p.n;b.onclick=function(){show(i)};bar.appendChild(b)});
+  sv.forEach(function(g){g.addEventListener('click',function(){show(+g.dataset.p)})});
+  function show(i){
+    var p=P[i];
+    sv.forEach(function(g){g.classList.toggle('on',+g.dataset.p===i)});
+    bar.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k===i)});
+    var c=p.c.charAt(0).toUpperCase()+p.c.slice(1);
+    var h='<h3><small>Pièce '+(i+1)+' sur '+P.length+' · '+p.n+'</small>'+c+'</h3>';
+    h+='<dl><dt>Ce que fait la pièce</dt><dd>'+p.f+'</dd></dl>';
+    h+='<dl class="strat"><dt>Ce que je regarde</dt><dd>'+p.l+'</dd></dl>';
+    if(p.t)h+='<dl class="wide"><dt>Sur le terrain</dt><dd>'+p.t+'<span class="see">'+p.e.map(function(x){return '<a href="'+x[0]+'">'+x[1]+' →</a>'}).join('')+'</span></dd></dl>';
+    if(i<P.length-1)h+='<div class="next">'+(p.x?'<p>'+p.x+'</p>':'<span></span>')+'<button type="button">Pièce suivante →</button></div>';
+    else h+='<div class="next"><p>Ta machine a une pièce qui coince ?</p><a class="btn primary" href="#contact">Parlons de ton projet</a></div>';
+    sh.innerHTML=h;
+    var nb=sh.querySelector('.next button'); if(nb)nb.onclick=function(){show(i+1)};
+  }
+  show(0);
+})();
+</script>
+</body>
+</html>
